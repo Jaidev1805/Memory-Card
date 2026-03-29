@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Asimovian&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.65);
+    padding: 24px;
+}
+
+.modal {
+    width: min(420px, 100%);
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 32px 28px;
+    text-align: center;
+    box-shadow: 0 24px 80px rgba(15, 23, 42, 0.18);
+}
+
+.modal h2 {
+    margin: 0 0 12px;
+}
+
+.modal p {
+    margin: 8px 0;
+}
+
+.modal-button {
+    margin-top: 20px;
+    border: none;
+    border-radius: 999px;
+    padding: 12px 22px;
+    background: #111827;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}

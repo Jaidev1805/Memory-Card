@@ -1,0 +1,27 @@
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    width: 200px;
+    height: 200px;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card-data {
+    margin-top: 10px;
+}
+
+.card-data h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
